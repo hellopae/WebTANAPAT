@@ -170,6 +170,10 @@ section.sec.tint{background:var(--paper)}
 .art-body h4,.art-body h5{color:var(--navy);margin:30px 0 10px;font-size:19px}
 .art-body p{margin:0 0 18px;color:#2c3a4d}
 .art-body img{border-radius:var(--radius);box-shadow:var(--shadow);margin:28px auto}
+.art-body .tbl-wrap{overflow-x:auto;margin:0 0 22px;-webkit-overflow-scrolling:touch}
+.art-body table.art-table{width:100%;min-width:520px;border-collapse:collapse;font-size:15.5px;line-height:1.7}
+.art-body table.art-table th,.art-body table.art-table td{border:1px solid var(--line);padding:10px 14px;text-align:left;vertical-align:top}
+.art-body table.art-table th{background:var(--blue-soft);color:var(--navy);font-family:var(--font-h);font-weight:600}
 .rel-list{list-style:none;margin:6px 0 24px;column-gap:40px}
 @media(min-width:860px){.rel-list{columns:2}}
 .rel-list li{padding:7px 0 7px 22px;position:relative;break-inside:avoid;font-size:15.5px;line-height:1.6}
